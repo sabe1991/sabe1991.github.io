@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aboperations.app",
+      "sha256_cert_fingerprints": [
+        "EB:DE:03:59:C6:A3:44:65:23:A0:EF:3C:89:11:14:D0:A5:31:14:E7:66:39:72:04:60:B2:36:6A:A9:56:D8:FD"
+      ]
+    }
+  }
+]
